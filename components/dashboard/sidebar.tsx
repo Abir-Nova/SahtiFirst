@@ -16,7 +16,6 @@ import {
   BarChart,
   Settings,
   LogOut,
-  ShieldAlert
 } from "lucide-react"
 
 export function Sidebar({ role }: { role: "patient" | "doctor" | "admin" }) {
@@ -55,11 +54,11 @@ export function Sidebar({ role }: { role: "patient" | "doctor" | "admin" }) {
   const roleLinks = links[role]
 
   return (
-    <div className="flex h-screen w-64 flex-col border-r bg-slate-50/40 dark:bg-slate-900/40">
+    <div className="flex h-screen w-64 flex-col border-r bg-white">
       <div className="flex h-14 items-center border-b px-4 lg:h-[60px] lg:px-6">
         <Link href="/" className="flex items-center gap-2 font-semibold">
           <ActivitySquare className="h-6 w-6 text-sky-500" />
-          <span className="text-slate-900 dark:text-white">SahtiFirst</span>
+          <span className="text-slate-900">SahtiFirst</span>
         </Link>
       </div>
       <div className="flex-1 overflow-auto py-2">
@@ -73,24 +72,26 @@ export function Sidebar({ role }: { role: "patient" | "doctor" | "admin" }) {
                 key={link.name}
                 href={link.href}
                 className={cn(
-                  "flex items-center gap-3 rounded-lg px-3 py-2 text-slate-500 transition-all hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-50",
-                  isActive ? "bg-slate-200/50 text-slate-900 dark:bg-slate-800 dark:text-slate-50" : ""
+                  "flex items-center gap-3 rounded-lg px-3 py-2 transition-all",
+                  isActive
+                    ? "bg-sky-50 text-sky-700 font-semibold"
+                    : "text-slate-600 hover:text-slate-900 hover:bg-slate-100"
                 )}
               >
-                <Icon className="h-4 w-4" />
+                <Icon className={cn("h-4 w-4", isActive ? "text-sky-600" : "text-slate-500")} />
                 {link.name}
               </Link>
             )
           })}
         </nav>
       </div>
-      <div className="mt-auto p-4">
+      <div className="mt-auto border-t p-4">
         <Link
           href="/"
           onClick={() => document.cookie = "demo_role=; path=/; expires=Thu, 01 Jan 1970 00:00:00 GMT"}
-          className="flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium text-slate-500 transition-all hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-50"
+          className="flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium text-slate-600 transition-all hover:text-slate-900 hover:bg-slate-100"
         >
-          <LogOut className="h-4 w-4" />
+          <LogOut className="h-4 w-4 text-slate-500" />
           Log out
         </Link>
       </div>
