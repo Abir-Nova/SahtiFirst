@@ -1,0 +1,32 @@
+[
+  {
+    "id": "analysis_001",
+    "report_id": "report_001",
+    "patient_id": "pat_001",
+    "summary": "Your blood test shows signs of a possible infection and mild anemia due to elevated white blood cells and low hemoglobin.",
+    "concerns": ["Elevated WBC count", "Low hemoglobin and RBC count"],
+    "recommendations": ["Consult a doctor for further evaluation of potential infection", "Consider iron supplementation if recommended by a physician"],
+    "urgency": "medium",
+    "urgency_reason": "Elevated WBC suggests active infection, requiring timely medical review.",
+    "specialist_recommended": "General Practitioner",
+    "lifestyle_suggestions": ["Ensure adequate rest", "Stay hydrated", "Eat iron-rich foods"],
+    "confidence_score": 88,
+    "status": "pending",
+    "created_at": "2026-05-16T10:05:00Z"
+  },
+  {
+    "id": "analysis_002",
+    "report_id": "report_002",
+    "patient_id": "pat_002",
+    "summary": "Your lab results indicate high cholesterol levels and poorly controlled blood sugar, which are critical markers for diabetes and cardiovascular disease.",
+    "concerns": ["High HbA1c (8.2%) indicating poor blood sugar control", "High LDL and total cholesterol", "Elevated triglycerides"],
+    "recommendations": ["Immediate consultation with an endocrinologist or primary care doctor", "Review and potential adjustment of diabetes medications", "Initiate cholesterol-lowering therapy"],
+    "urgency": "high",
+    "urgency_reason": "Concurrent poorly controlled diabetes and hyperlipidemia pose a significant cardiovascular risk.",
+    "specialist_recommended": "Endocrinologist",
+    "lifestyle_suggestions": ["Strictly follow a diabetic diet", "Increase cardiovascular exercise", "Avoid trans fats and high-sugar foods"],
+    "confidence_score": 95,
+    "status": "approved",
+    "created_at": "2026-05-15T14:35:00Z"
+  }
+]

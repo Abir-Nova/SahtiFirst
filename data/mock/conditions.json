@@ -1,0 +1,42 @@
+[
+  {
+    "id": "cond_001",
+    "name": "Type 2 Diabetes",
+    "icd_code": "E11",
+    "symptoms": ["frequent urination", "fatigue", "blurred vision", "slow healing"],
+    "recommended_specialist": "Endocrinologist",
+    "urgency_default": "medium",
+    "lifestyle_suggestions": ["low-sugar diet", "daily exercise", "weight management"],
+    "sources": ["WHO", "NICE guidelines"]
+  },
+  {
+    "id": "cond_002",
+    "name": "Hypertension",
+    "icd_code": "I10",
+    "symptoms": ["headaches", "shortness of breath", "nosebleeds", "dizziness"],
+    "recommended_specialist": "Cardiologist",
+    "urgency_default": "medium",
+    "lifestyle_suggestions": ["low-sodium diet", "regular physical activity", "stress management"],
+    "sources": ["AHA", "WHO"]
+  },
+  {
+    "id": "cond_003",
+    "name": "Anemia",
+    "icd_code": "D50",
+    "symptoms": ["fatigue", "weakness", "pale skin", "chest pain", "cold hands"],
+    "recommended_specialist": "Hematologist",
+    "urgency_default": "low",
+    "lifestyle_suggestions": ["iron-rich diet", "vitamin C supplementation"],
+    "sources": ["Mayo Clinic"]
+  },
+  {
+    "id": "cond_004",
+    "name": "Hyperthyroidism",
+    "icd_code": "E05",
+    "symptoms": ["weight loss", "rapid heartbeat", "nervousness", "sweating"],
+    "recommended_specialist": "Endocrinologist",
+    "urgency_default": "medium",
+    "lifestyle_suggestions": ["reduce iodine intake", "calcium supplements"],
+    "sources": ["ATA"]
+  }
+]

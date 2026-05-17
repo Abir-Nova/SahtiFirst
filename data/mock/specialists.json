@@ -1,0 +1,22 @@
+[
+  {
+    "id": "spec_001",
+    "name": "Cardiologist",
+    "description": "Specializes in diagnosing and treating diseases of the cardiovascular system, including the heart and blood vessels."
+  },
+  {
+    "id": "spec_002",
+    "name": "Endocrinologist",
+    "description": "Specializes in conditions affecting the endocrine system, such as diabetes and thyroid disorders."
+  },
+  {
+    "id": "spec_003",
+    "name": "Hematologist",
+    "description": "Specializes in diseases of the blood and blood-forming organs."
+  },
+  {
+    "id": "spec_004",
+    "name": "General Practitioner",
+    "description": "A medical doctor who treats acute and chronic illnesses and provides preventive care and health education."
+  }
+]

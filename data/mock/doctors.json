@@ -1,0 +1,41 @@
+[
+  {
+    "id": "doc_001",
+    "user_id": "usr_doc_001",
+    "name": "Dr. Alan Grant",
+    "specialty": "Cardiologist",
+    "license_no": "MED-12345",
+    "hospital": "City General Hospital",
+    "rating": 4.8,
+    "verified": true,
+    "available": true,
+    "lat": 37.7749,
+    "lng": -122.4194
+  },
+  {
+    "id": "doc_002",
+    "user_id": "usr_doc_002",
+    "name": "Dr. Ellie Sattler",
+    "specialty": "Endocrinologist",
+    "license_no": "MED-67890",
+    "hospital": "Westside Clinic",
+    "rating": 4.9,
+    "verified": true,
+    "available": true,
+    "lat": 37.7849,
+    "lng": -122.4094
+  },
+  {
+    "id": "doc_003",
+    "user_id": "usr_doc_003",
+    "name": "Dr. Ian Malcolm",
+    "specialty": "General Practitioner",
+    "license_no": "MED-11223",
+    "hospital": "Downtown Medical Center",
+    "rating": 4.5,
+    "verified": false,
+    "available": true,
+    "lat": 37.7649,
+    "lng": -122.4294
+  }
+]

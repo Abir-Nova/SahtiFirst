@@ -1,0 +1,57 @@
+[
+  {
+    "id": "pat_001",
+    "user_id": "usr_pat_001",
+    "name": "Sarah Jenkins",
+    "dob": "1985-04-12",
+    "gender": "Female",
+    "blood_type": "A+",
+    "allergies": ["Penicillin", "Peanuts"],
+    "conditions": ["Asthma"],
+    "phone": "555-0101"
+  },
+  {
+    "id": "pat_002",
+    "user_id": "usr_pat_002",
+    "name": "Michael Chen",
+    "dob": "1972-11-05",
+    "gender": "Male",
+    "blood_type": "O-",
+    "allergies": [],
+    "conditions": ["Type 2 Diabetes", "Hypertension"],
+    "phone": "555-0102"
+  },
+  {
+    "id": "pat_003",
+    "user_id": "usr_pat_003",
+    "name": "Emily Davis",
+    "dob": "1993-08-22",
+    "gender": "Female",
+    "blood_type": "B+",
+    "allergies": ["Latex"],
+    "conditions": [],
+    "phone": "555-0103"
+  },
+  {
+    "id": "pat_004",
+    "user_id": "usr_pat_004",
+    "name": "James Wilson",
+    "dob": "1960-02-15",
+    "gender": "Male",
+    "blood_type": "AB+",
+    "allergies": ["Aspirin"],
+    "conditions": ["Coronary Artery Disease"],
+    "phone": "555-0104"
+  },
+  {
+    "id": "pat_005",
+    "user_id": "usr_pat_005",
+    "name": "Olivia Martinez",
+    "dob": "1988-12-30",
+    "gender": "Female",
+    "blood_type": "O+",
+    "allergies": [],
+    "conditions": ["Hypothyroidism"],
+    "phone": "555-0105"
+  }
+]

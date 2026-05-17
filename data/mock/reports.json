@@ -1,0 +1,35 @@
+[
+  {
+    "id": "report_001",
+    "patient_id": "pat_001",
+    "type": "lab",
+    "title": "Complete Blood Count",
+    "raw_text": "WBC: 11.2 (High), RBC: 3.9 (Low), Hemoglobin: 10.8 g/dL (Low), Platelets: 250,000",
+    "expected_urgency": "medium",
+    "expected_conditions": ["Anemia", "Possible infection"],
+    "status": "pending",
+    "uploaded_at": "2026-05-16T10:00:00Z"
+  },
+  {
+    "id": "report_002",
+    "patient_id": "pat_002",
+    "type": "lab",
+    "title": "Lipid Panel & A1C",
+    "raw_text": "Total Cholesterol: 240 mg/dL, LDL: 160 mg/dL, HDL: 40 mg/dL, Triglycerides: 200 mg/dL. HbA1c: 8.2%",
+    "expected_urgency": "high",
+    "expected_conditions": ["Type 2 Diabetes", "Hyperlipidemia"],
+    "status": "approved",
+    "uploaded_at": "2026-05-15T14:30:00Z"
+  },
+  {
+    "id": "report_003",
+    "patient_id": "pat_003",
+    "type": "imaging",
+    "title": "Chest X-Ray",
+    "raw_text": "Lungs are clear. No focal consolidation, pneumothorax, or large pleural effusion. Heart size is normal.",
+    "expected_urgency": "low",
+    "expected_conditions": ["Healthy"],
+    "status": "pending",
+    "uploaded_at": "2026-05-17T09:15:00Z"
+  }
+]
